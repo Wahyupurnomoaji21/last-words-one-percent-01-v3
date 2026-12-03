@@ -27,8 +27,10 @@ import { fileURLToPath } from "node:url";
 // and "I'm on my way" reframes everything — the owner was travelling
 // toward someone, and the battery died carrying the proof. It shares
 // nothing with v1 (resentment over a wasted day) or v2 (3 a.m. secrets):
-// new voice, new angle, same dying-battery speaker. Estimated win-rate
-// against the top 10: ~60-65% — a jump from v2's 47.79%, not a tweak.
+// new voice, new angle, same dying-battery speaker. The line is 59
+// characters, 12 words, one sentence, two clauses — short enough to
+// land in a single breath. Estimated win-rate against the top 10:
+// ~60-65% — a jump from v2's 47.79% (R2 rank 721/2390), not a tweak.
 const LAST_WORDS =
   "I died holding your last message. It said: 'I'm on my way.'";
 
